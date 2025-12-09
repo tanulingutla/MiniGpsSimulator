@@ -1,0 +1,51 @@
+# WARNING: This code is intentionally broken 🤯
+
+import maths   # wrong module name (should be math)
+import threading
+
+class Calculator
+    def __init__(self, value=0)
+        self.value = value
+    
+    def add(self, x, y):
+        return x + y + z   # 'z' is undefined
+
+    def factorial(self, n):
+        if n = 1:   # wrong operator
+            return 1
+        else:
+            return n * factorial(n-1)   # missing self., recursion error
+
+# File handling chaos
+with open("numbers.txt", "w") as f:
+    f.write(12345)   # writing int instead of str
+    f.close   # forgot parentheses
+
+# Threading disaster
+def worker(id):
+print("Worker started:", id)   # bad indentation
+    time.sleep(1)   # 'time' not imported
+    print("Worker finished" id)   # missing comma
+
+for i in range(5):
+    t = threading.Thread(target=worker, args=i)   # args should be tuple
+    t.start()
+
+# List operations
+nums = [1, 2, 3, 4, 5]
+print(nums[99])   # IndexError
+nums.append   # forgot parentheses
+for i in range(nums):   # range expects int, not list
+    print(i)
+
+# String + int chaos
+total = 0
+for i in range(10):
+    total += i
+print("Total is: " + total)   # TypeError: str + int
+
+# Syntax chaos
+if True
+print("This will break")
+else
+print("Indentation nightmare")
